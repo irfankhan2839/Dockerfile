@@ -1,0 +1,11 @@
+# Use PHP with Apache
+FROM php:8.1-apache
+
+# Copy your HTML/PHP files to Apache's web root
+COPY . /var/www/html/
+
+# Give proper permissions
+RUN chmod -R 755 /var/www/html
+
+# Expose port 80 for web traffic
+EXPOSE 80
